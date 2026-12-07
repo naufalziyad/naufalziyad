@@ -53,7 +53,7 @@ Working at [CIMB Niaga](https://www.cimbniaga.co.id/id/personal/index), focused 
  
 - 🏗️ API architecture, integration patterns, and legacy-to-microservices migration
 - 🧑‍🤝‍🧑 Engineering leadership: team building, hiring, and stakeholder management
-- 🚀 Career growth from software engineer to engineering manager
+- 🚀 Career growth from software engineer to engineering leader
  
 I also mentor on **[ADPList](https://adplist.org/mentors/naufal-ziyad-luthfiansyah)**, so feel free to book a session.
  
